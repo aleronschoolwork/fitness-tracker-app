@@ -1,3 +1,6 @@
 # fitness-tracker-app
 agile lab ahhh
-AAAsandfasfawkfajefsfhshjfwjhfhsfwekfek
+Registration and Login
+Diet plan
+Fitness Schedule
+Payment Subsscription
